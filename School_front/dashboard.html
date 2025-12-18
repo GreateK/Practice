@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школьная система</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard">
+    <!-- Хедер -->
+    <header class="header">
+        <div class="brand">
+            <i class="fas fa-book"></i>
+            <h1>Школьная система</h1>
+        </div>
+        
+        <div class="user-info">
+            <span class="user-name" id="user-name">Загрузка...</span>
+            <span class="user-badge" id="user-role">...</span>
+        </div>
+        
+        <div class="nav-buttons">
+            <button class="nav-btn active" data-page="profile">
+                <i class="fas fa-user"></i> Профиль
+            </button>
+            <button class="nav-btn" data-page="schedule">
+                <i class="fas fa-calendar-alt"></i> Расписание
+            </button>
+            <button class="nav-btn" data-page="panel">
+                <i class="fas fa-list"></i> Управление
+            </button>
+            <button id="logout-btn" class="nav-btn">
+                <i class="fas fa-sign-out-alt"></i> Выход
+            </button>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main-content">
+        <!-- Профиль -->
+        <div id="profile-page" class="page active">
+            <div class="profile-container">
+                <div class="profile-header">
+                    <h2><i class="fas fa-user-circle"></i> Личный кабинет</h2>
+                    <div class="user-badge" id="profile-role">...</div>
+                </div>
+                
+                <div class="profile-info">
+                    <div class="info-item">
+                        <h3>ФИО</h3>
+                        <p id="user-fullname">Загрузка...</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p id="user-email">Загрузка...</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h3>ID пользователя</h3>
+                        <p id="user-id">Загрузка...</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h3>Статус</h3>
+                        <p id="user-status">Загрузка...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Расписание -->
+        <div id="schedule-page" class="page">
+            <div class="schedule-container">
+                <div class="schedule-header">
+                    <h2><i class="fas fa-calendar-alt"></i> Расписание занятий</h2>
+                    
+                    <div class="week-selector">
+                        <button class="week-btn" id="prev-week">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="current-week" id="current-week">Неделя 12-18 марта</div>
+                        <button class="week-btn" id="next-week">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="schedule-grid" id="schedule-grid">
+                    <div class="loading">
+                        <span class="spinner"></span> Загрузка расписания...
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Панель управления -->
+        <div id="panel-page" class="page">
+            <div class="panel-container" id="panel-content">
+                <div class="loading">
+                    <span class="spinner"></span> Определение доступных функций...
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
